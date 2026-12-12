@@ -3,7 +3,7 @@
 
 package:
   name: r-hunspell
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4023df2eef4e081eac52efa1ecccc4b31f7941439ce276f4094b9d5a02787535
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
